@@ -1,1 +1,1 @@
-- [Sub/subpage1](home.md)
+- [Sub/subpage1](Home.md)
