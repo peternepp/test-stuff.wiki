@@ -1,1 +1,1 @@
-- [Sub/subpage1](/subcontent/subpage-1.md)
+- [Sub/subpage1](subcontent/subpage-1.md)
