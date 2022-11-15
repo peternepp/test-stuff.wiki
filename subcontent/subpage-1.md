@@ -1,6 +1,6 @@
 # Sub-Page 1
 
-![Example image](sub-image.png)
+![Example image](../subcontent/sub-image.png)
 
 ```mermaid
 sequenceDiagram
