@@ -1,7 +1,7 @@
 # Sub-Page 1
 
-![Example image](../subcontent/sub-image.png)
-![Example image](sub-image.png)
+![image ../subcontent/sub-image.png](../subcontent/sub-image.png)
+![image sub-image.png](sub-image.png)
 
 ```mermaid
 sequenceDiagram
